@@ -7,6 +7,7 @@
 
 [![License](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](pyproject.toml)
+[![Version](https://img.shields.io/badge/version-1.5-blue.svg)](CHANGELOG.md)
 [![Status](https://img.shields.io/badge/status-early%20preview-orange.svg)](CHANGELOG.md)
 
 > 让机器人先“想清楚”，再动。  
@@ -249,6 +250,25 @@ class ActuatorAdapter(Protocol):
 ```
 
 示例见 [examples/minimal_agent.py](examples/minimal_agent.py) 与 [docs/robot-integration.md](docs/robot-integration.md)。
+
+## v1.5：完整机器人元认知骨架（`skeleton/`）
+
+v1.5 在保留原有开放框架与五接口契约的基础上，新增了完整的机器人元认知骨架源码 `skeleton/`：
+
+- `skeleton/logic/`、`skeleton/think/`、`skeleton/ground/`、`skeleton/emerge/`、`skeleton/situation/`、`skeleton/world/`：符号推理、概念接地、事态语义、自我状态与自主闭环。
+- `skeleton/robot/`、`skeleton/desktop/`、`skeleton/tools/`：机器人适配、离线语音/视觉/空间能力与桌面交互。
+- `skeleton/models/`、`skeleton/logic/kb.sqlite3`、`skeleton/logic/geo_base.tsv`、`skeleton/logic/commonsense_book.json`：离线模型与运行数据。
+- `skeleton/server.py`、`skeleton/网页端.html`：本地服务与网页端。
+- `skeleton/tests/`：回归测试与演示脚本。
+
+快速查看：
+
+```bash
+python3 skeleton/server.py        # 启动本地骨架服务（按脚本内端口/参数）
+python3 skeleton/tests/run_all.py # 全量回归（约 10 分钟）
+```
+
+骨架的详细模块说明见 [skeleton/README.md](skeleton/README.md)。`skeleton/` 中不包含本机部署脚本、运行时日志、个人配置或缓存；大模型/数据文件已随仓库一并提供。
 
 ## 目录结构
 

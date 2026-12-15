@@ -14,7 +14,7 @@ def run_task(*args, **kwargs):
     from .embodied import run_task as _run_task
     return _run_task(*args, **kwargs)
 
-__version__ = "0.1.0"
+__version__ = "1.5"
 
 __all__ = [
     "Core",

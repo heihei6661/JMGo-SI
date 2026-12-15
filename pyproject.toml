@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "jmgo-cognition"
-version = "0.1.0"
+version = "1.5"
 description = "Offline-first cognitive skeleton for embodied agents and robots (open framework)"
 readme = "README.md"
 requires-python = ">=3.10"

@@ -1,0 +1,72 @@
+[
+ {
+  "word": "兰州",
+  "cls": "地名",
+  "attrs": {
+   "country": "中国",
+   "admin1": "甘肃",
+   "admin2": "兰州市",
+   "lat": 36.05701,
+   "lon": 103.83987,
+   "tz": "Asia/Shanghai",
+   "id": 1804430
+  },
+  "src": "open-meteo-geocoding@实际返回",
+  "tier": "源注",
+  "ts": 1792755011
+ },
+ {
+  "word": "杭州",
+  "cls": "地名",
+  "attrs": {
+   "country": "CN",
+   "admin1": "02",
+   "admin2": "",
+   "lat": 30.0,
+   "lon": 119.6,
+   "tz": "Asia/Shanghai",
+   "id": "geo_25309022",
+   "last_fc": "杭州（CN·02）明天 9.7–19.5°C，最大降水概率 0%",
+   "last_fc_ts": 1793102006
+  },
+  "src": "geonames 本地账",
+  "tier": "源注",
+  "ts": 1793102005
+ },
+ {
+  "word": "上海",
+  "cls": "地名",
+  "attrs": {
+   "country": "CN",
+   "admin1": "23",
+   "admin2": "",
+   "lat": 31.16667,
+   "lon": 121.41667,
+   "tz": "Asia/Shanghai",
+   "id": "geo_67273988",
+   "last_fc": "上海（CN·23）明天 12.1–20.0°C，最大降水概率 4%",
+   "last_fc_ts": 1793108190
+  },
+  "src": "geonames 本地账",
+  "tier": "源注",
+  "ts": 1793108188
+ },
+ {
+  "word": "成都",
+  "cls": "地名",
+  "attrs": {
+   "country": "CN",
+   "admin1": "32",
+   "admin2": "",
+   "lat": 30.75982,
+   "lon": 103.87055,
+   "tz": "Asia/Shanghai",
+   "id": "geo_4005800",
+   "last_fc": "成都（CN·32）明天 12.9–21.4°C，最大降水概率 4%",
+   "last_fc_ts": 1793650716
+  },
+  "src": "geonames 本地账",
+  "tier": "源注",
+  "ts": 1793650715
+ }
+]
