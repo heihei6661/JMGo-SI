@@ -1523,8 +1523,16 @@ RAG    五步回路：搜网→抓正文(浏览器兜底)→懂模块→编译�
 
 ## 运行
 
+前置依赖（Python 3.10+，从仓库根目录执行）：
+
 ```bash
-cd ~/Desktop/全新骨架
+pip install -r skeleton/requirements.txt
+```
+
+语音/视觉/ROS 2 相关依赖为可选项，缺省时对应能力会自动跳过；树莓派/Jetson 部署见下文“板端部署”。
+
+```bash
+cd skeleton
 
 python3 tests/run_all.py        # 213 项回归，约 10 分钟
 ONLINE=1 python3 tests/run_all.py   # +2 项在线实验（需网络）
@@ -1535,7 +1543,7 @@ python3 tests/questions.py      # 10 种题型
 网页端（沙盘当器官）：
 
 ```bash
-cd ~/Desktop/全新骨架
+cd skeleton
 python3 server.py 8000          # 打开 http://127.0.0.1:8000
 ```
 

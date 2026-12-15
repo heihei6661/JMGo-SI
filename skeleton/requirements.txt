@@ -1,0 +1,23 @@
+# JMGo-SI v1.5 robot metacognition skeleton dependencies
+# Core
+numpy>=1.24
+certifi
+Pillow
+requests
+scipy
+openpyxl
+pypinyin
+zhconv
+
+# Optional: offline perception / voice / browser / serial adapters
+# These are optional at runtime; missing modules are skipped by the skeleton.
+onnxruntime
+opencv-python
+insightface
+mediapipe
+sherpa-onnx
+sounddevice
+soundcard
+playwright
+pyserial
+rembg
